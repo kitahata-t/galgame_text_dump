@@ -1,4 +1,4 @@
-# Galgame Text Dump — スクショ + OCR GUI
+# Galgame Text Dump
 
 ビジュアルノベル等の画面から、発話者（name）と台詞（utterance）を同時にスクリーンショットし、OCRで「発話者, 台詞」をCSVに追記していくシンプルなデスクトップツールです。
 
