@@ -9,7 +9,7 @@
 
 
 ## 動作環境
-- Windows 推奨（macOS/Linux でも動作する可能性はありますが未検証）
+- Windows 推奨（macOS/Linux未検証）
 - Python 3.10+
 
 使用ライブラリ：
